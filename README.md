@@ -25,7 +25,7 @@ else:
 ```
 
 ### Output
-![1. Conditional Statements in Python: Even or Odd Checker Output](./M1_output1.png)
+<img width="600" height="192" alt="image" src="https://github.com/user-attachments/assets/3f51a42f-07d4-444d-b652-459de5417090" />
 
 ### Result
 The Python program to check whether a given number is even or odd was executed and verified successfully.
@@ -54,7 +54,7 @@ print("d:", d)
 ```
 
 ### Output
-![2. Datatypes - Boolean Expression Evaluation Output](./M1_output2.png)
+<img width="632" height="243" alt="image" src="https://github.com/user-attachments/assets/34f6ab39-dd2c-43fa-a855-039995ab13c7" />
 
 ### Result
 The boolean and arithmetic expressions were evaluated and printed successfully.
@@ -79,7 +79,7 @@ print(ch2)
 ```
 
 ### Output
-![3. Datatypes - Character Literals Output](./M1_output3.png)
+<img width="577" height="187" alt="image" src="https://github.com/user-attachments/assets/9f12e81b-1641-46ff-af73-b80922aadfc5" />
 
 ### Result
 The character literals `'T'` and `'a'` were printed successfully.
@@ -107,7 +107,7 @@ print("Imaginary part:", x.imag)
 ```
 
 ### Output
-![4. Datatypes - Complex Number Output](./M1_output4.png)
+<img width="667" height="256" alt="image" src="https://github.com/user-attachments/assets/42c4e216-272d-41c4-a12d-11a9478bc5d3" />
 
 ### Result
 The complex number and its real and imaginary parts were created and displayed successfully.
@@ -130,7 +130,7 @@ print(men_stepped_on_the_moon)
 ```
 
 ### Output
-![5. Datatypes - String Literals Output](./M1_output5.png)
+<img width="786" height="206" alt="image" src="https://github.com/user-attachments/assets/668313d4-8538-44dd-b6fc-11ef6ea48dfe" />
 
 ### Result
 The string was read from the user and printed successfully.
