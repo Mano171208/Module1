@@ -10,6 +10,18 @@ To write a Python program to read a string from the user and then print it.
 
 ## 🧾 Program
 
+```python
+men_stepped_on_the_moon = input("Enter a string: ")
+print(men_stepped_on_the_moon)
+```
+
 ## Output
 
+```text
+Enter a string: Hello Python!
+Hello Python!
+```
+
 ## Result
+
+Thus, the Python program to read and print a string literal from the user was written, executed, and verified successfully.
